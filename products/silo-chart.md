@@ -2,16 +2,21 @@
 
 A browser-based technical analysis workspace with drawing tools, analysis layers, presentation mode, replay, watchlists and economic context.
 
-## Current milestone — 29 November 2026
+## Current milestone — 30 November 2026
 
-The first broker integration milestone is owner-accepted. Five instruments are available, including gold, EUR/USD, GBP/USD, the US dollar index and S&P 500 cash-index chart. Historical chart display has been demonstrated; live movement validation remains a separate acceptance check.
+The second milestone of the OPO broker integration is implemented and verified in production. The authenticated chart workspace now offers a searchable instrument catalog, bounded on-demand market-data activation, per-user watchlists and broker session status.
 
-Recent releases include group selection, nested drawing selection, readable numeric typography and persistent workspace controls.
+- 314 actual catalog instruments were discovered from the connected broker.
+- The original five instruments and their historical candle series remain available.
+- On-demand BTC/USD activation, actual broker candle retrieval, and chart rendering were verified.
+- Existing analytical capabilities, including group selection, nested drawing selection, readable numeric typography and persistent workspace controls, remain in the deployed chart.
+
+The catalog represents available broker instruments, not a claim that every instrument streams simultaneously. The current feed is candle data; live bid/ask quotes and market movement for instruments outside their trading session are not asserted.
 
 ## Roadmap
 
-Searchable broker instrument catalog and bounded on-demand market data activation; additional broker integrations follow separately. No claim of public data redistribution rights or multi-broker completion.
+Additional broker integrations and broker-separated market-data identity follow as a separate milestone. No claim of public data redistribution rights or completed multi-broker support.
 
 ## Status
 
-Operational first milestone / active expansion.
+Operational second milestone / active expansion.
