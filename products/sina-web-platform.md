@@ -39,3 +39,7 @@ Future website capabilities are separate enhancements. This release does not imp
 ## Maintenance
 
 Preserve the accepted design and content, monitor operation, publish approved material and repair verified regressions. Define new features as independently scoped work.
+
+## November 2026 milestone
+
+Recent source updates include bilingual interactive lessons, newsroom workflows, share links, editorial image accessibility, document export improvements and member profile controls. Individual release acceptance is tracked separately.

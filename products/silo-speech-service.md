@@ -53,3 +53,7 @@ System concept, product architecture, workflow design, quality criteria, failure
 ## Status
 
 **Active Production Pilot — long-form workflow and Premiere rough-cut export operational**
+
+## November 2026 milestone
+
+SILO Studio extends speech processing into an editing workspace with subtitle and rough-cut exports. Motion preset library and scoped AI coordination changes are in the development baseline; latest runtime acceptance remains separate.

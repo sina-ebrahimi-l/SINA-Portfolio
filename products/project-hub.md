@@ -36,3 +36,7 @@ Internal links, private operational data and implementation detail are omitted f
 ## Status
 
 **In Production / Internal Use**
+
+## November 2026 milestone
+
+The strategic atlas and shared release orchestration extend the operational index with dependency visualization and evidence-based readiness tracking. Latest runtime acceptance is tracked separately from source changes.

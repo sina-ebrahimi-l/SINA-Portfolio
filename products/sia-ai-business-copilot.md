@@ -34,3 +34,7 @@ Product strategy, workflow architecture, business logic, operational design, qua
 ## Status
 
 **In Production**
+
+## November 2026 milestone
+
+Customer identity reconciliation and owner-audited subscription and payment workflows have been improved. No customer records are published here.

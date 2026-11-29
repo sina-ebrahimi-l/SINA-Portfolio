@@ -33,3 +33,7 @@ The public portfolio documents responsibilities and outcomes, not private platfo
 ## Status
 
 **In Production / Active Maintenance**
+
+## November 2026 milestone
+
+Self-hosted runtime alternatives for selected publishing and newsroom services have been integrated into their source baselines. Migration acceptance is tracked service by service.

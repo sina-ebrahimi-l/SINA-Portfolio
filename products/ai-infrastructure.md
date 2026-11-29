@@ -32,3 +32,7 @@ Provider credentials, exact routing rules, private endpoints, fallback threshold
 ## Status
 
 **In Production / Active Expansion**
+
+## November 2026 milestone
+
+Shared release orchestration, scoped multi-agent coordination and self-hosted runtime alternatives have advanced. Deployment verification is tracked per service; external platform approval requirements remain unchanged.

@@ -53,3 +53,7 @@ Founder, trader, educator, product strategist and ecosystem architect.
 ## Status
 
 **In Production / Active Expansion**
+
+## November 2026 milestone
+
+[SILO Chart](silo-chart.md) adds an operational first broker charting milestone alongside the trading journal. The editorial platform also supports interactive learning material and market analysis workflows.
