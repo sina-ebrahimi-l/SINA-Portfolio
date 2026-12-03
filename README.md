@@ -9,6 +9,7 @@ Together they form **SINA OS**: a connected operating environment designed to re
 ### Trading & Community
 - [SILO Chart](products/silo-chart.md) — operational second milestone
 - [SILO Trading Journal](products/trading-journal.md)
+- [SILO Pulse](products/silo-pulse.md) — **Operational / Production** at [pulse.sinaebrahimi.com](https://pulse.sinaebrahimi.com)
 - [VIP Community Platform](products/vip-community-platform.md)
 - [SINA Trading Ecosystem](products/sina-trading-ecosystem.md)
 

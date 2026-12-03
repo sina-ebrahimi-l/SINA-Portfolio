@@ -3,6 +3,7 @@
 ## Trading & Community
 - [SILO Chart](silo-chart.md)
 - [SILO Trading Journal](trading-journal.md)
+- [SILO Pulse](silo-pulse.md) — **Operational / Production**
 - [VIP Community Platform](vip-community-platform.md)
 - [SINA Trading Ecosystem](sina-trading-ecosystem.md)
 
